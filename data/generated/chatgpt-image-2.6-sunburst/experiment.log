@@ -1,0 +1,190 @@
+[01:10:20] NOTE: chatgpt-image-2.6-sunburst not in catalog -> using gpt-image-2.6-sunburst
+[01:10:20] === Experiment start | model=gpt-image-2.6-sunburst ===
+[01:10:20] GEN  model-0 x necklace-01 ...
+[01:10:23]      API_ERROR pre-consume quota failed, remaining user quota: ＄0.022238, required pre-consume quota: ＄0.051520 (request id: 202612082140231089403808268d9d6wWRFktV6)
+[01:10:23] FAIL model-0 x necklace-01
+[01:10:25] GEN  model-0 x necklace-02 ...
+[01:10:30]      API_ERROR pre-consume quota failed, remaining user quota: ＄0.022238, required pre-consume quota: ＄0.051520 (request id: 202612082140296948941968268d9d6tPc6DjsH)
+[01:10:30] FAIL model-0 x necklace-02
+[01:10:32] GEN  model-0 x necklace-03 ...
+[01:10:36]      API_ERROR pre-consume quota failed, remaining user quota: ＄0.022238, required pre-consume quota: ＄0.051520 (request id: 202612082140363452965558268d9d6ARCJM7tC)
+[01:10:36] FAIL model-0 x necklace-03
+[01:10:38] GEN  model-1 x necklace-01 ...
+[01:10:43]      API_ERROR pre-consume quota failed, remaining user quota: ＄0.022238, required pre-consume quota: ＄0.051520 (request id: 202612082140431244805848268d9d6uubjkGmC)
+[01:10:43] FAIL model-1 x necklace-01
+[01:10:45] GEN  model-1 x necklace-02 ...
+[01:10:49]      API_ERROR pre-consume quota failed, remaining user quota: ＄0.022238, required pre-consume quota: ＄0.051520 (request id: 202612082140494026474698268d9d6xotjXMUT)
+[01:10:49] FAIL model-1 x necklace-02
+[01:10:51] GEN  model-1 x necklace-03 ...
+[01:10:55]      API_ERROR pre-consume quota failed, remaining user quota: ＄0.022238, required pre-consume quota: ＄0.051520 (request id: 202612082140552970863908268d9d619CJtxwj)
+[01:10:55] FAIL model-1 x necklace-03
+[01:10:57] GEN  amie x necklace-01 ...
+[01:11:02]      API_ERROR pre-consume quota failed, remaining user quota: ＄0.022238, required pre-consume quota: ＄0.051520 (request id: 202612082141023398888268268d9d6ZWp0SM9U)
+[01:11:02] FAIL amie x necklace-01
+[01:11:04] GEN  amie x necklace-02 ...
+[01:11:34]      API_ERROR pre-consume quota failed, remaining user quota: ＄0.022238, required pre-consume quota: ＄0.051520 (request id: 202612082141344494937288268d9d6nHzy0q9V)
+[01:11:34] FAIL amie x necklace-02
+[01:11:36] GEN  amie x necklace-03 ...
+[01:11:49]      API_ERROR pre-consume quota failed, remaining user quota: ＄0.022238, required pre-consume quota: ＄0.051520 (request id: 202612082141485358545008268d9d6N0MIdY73)
+[01:11:49] FAIL amie x necklace-03
+[01:11:51] === Experiment end ===
+[01:16:05] NOTE: chatgpt-image-2.6-sunburst not in catalog -> using gpt-image-2.6-sunburst
+[01:16:05] === Experiment start | model=gpt-image-2.6-sunburst ===
+[01:16:05] GEN  model-0 x necklace-01 ...
+[01:16:06]      API_ERROR request failed (request id: 202612082146060783269318268d9d6S2tSJjb5)
+[01:16:06] FAIL model-0 x necklace-01
+[01:16:08] GEN  model-0 x necklace-02 ...
+[01:16:09]      API_ERROR request failed (request id: 202612082146092899776848268d9d6IoxGMj9s)
+[01:16:09] FAIL model-0 x necklace-02
+[01:16:11] GEN  model-0 x necklace-03 ...
+[01:16:13]      API_ERROR request failed (request id: 202612082146127114759018268d9d6vGrhkic0)
+[01:16:13] FAIL model-0 x necklace-03
+[01:16:15] GEN  model-1 x necklace-01 ...
+[01:16:16]      API_ERROR request failed (request id: 202612082146162139092808268d9d67D0LX8E0)
+[01:16:16] FAIL model-1 x necklace-01
+[01:16:18] GEN  model-1 x necklace-02 ...
+[01:16:20]      API_ERROR request failed (request id: 202612082146198440823238268d9d68ro97mjS)
+[01:16:20] FAIL model-1 x necklace-02
+[01:16:22] GEN  model-1 x necklace-03 ...
+[01:16:23]      API_ERROR request failed (request id: 202612082146234591993008268d9d60BwVIXYj)
+[01:16:23] FAIL model-1 x necklace-03
+[01:16:25] GEN  amie x necklace-01 ...
+[01:16:26]      API_ERROR request failed (request id: 202612082146264637564818268d9d6zz4TE2Vs)
+[01:16:26] FAIL amie x necklace-01
+[01:16:28] GEN  amie x necklace-02 ...
+[01:16:30]      API_ERROR request failed (request id: 202612082146295626898898268d9d6a9mWvekN)
+[01:16:30] FAIL amie x necklace-02
+[01:16:32] GEN  amie x necklace-03 ...
+[01:16:33]      API_ERROR request failed (request id: 202612082146329930788498268d9d6EQ9hhNrK)
+[01:16:33] FAIL amie x necklace-03
+[01:16:35] === Experiment end ===
+[01:18:50] NOTE: chatgpt-image-2.6-sunburst not in catalog -> using gpt-image-2.6-sunburst
+[01:18:50] === Experiment start | model=gpt-image-2.6-sunburst ===
+[01:18:50] GEN  model-0 x necklace-01 ...
+[01:19:12]      Traceback (most recent call last):
+[01:19:12]      File "<string>", line 8, in <module>
+[01:19:12]      open('data/generated/chatgpt-image-2.6-sunburst/model-0-x-necklace-01.png','wb').write(base64.b64decode(d['data'][0]['b64_json']))
+[01:19:12]      ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+[01:19:12]      File "/Users/mohammadali/.pyenv/versions/3.13.13/lib/python3.13/base64.py", line 83, in b64decode
+[01:19:12]      s = _bytes_from_decode_data(s)
+[01:19:12]      File "/Users/mohammadali/.pyenv/versions/3.13.13/lib/python3.13/base64.py", line 45, in _bytes_from_decode_data
+[01:19:12]      raise TypeError("argument should be a bytes-like object or ASCII "
+[01:19:12]      "string, not %r" % s.__class__.__name__) from None
+[01:19:12]      TypeError: argument should be a bytes-like object or ASCII string, not 'NoneType'
+[01:19:12] FAIL model-0 x necklace-01
+[01:19:14] GEN  model-0 x necklace-02 ...
+[01:19:35]      Traceback (most recent call last):
+[01:19:35]      File "<string>", line 8, in <module>
+[01:19:35]      open('data/generated/chatgpt-image-2.6-sunburst/model-0-x-necklace-02.png','wb').write(base64.b64decode(d['data'][0]['b64_json']))
+[01:19:35]      ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+[01:19:35]      File "/Users/mohammadali/.pyenv/versions/3.13.13/lib/python3.13/base64.py", line 83, in b64decode
+[01:19:35]      s = _bytes_from_decode_data(s)
+[01:19:35]      File "/Users/mohammadali/.pyenv/versions/3.13.13/lib/python3.13/base64.py", line 45, in _bytes_from_decode_data
+[01:19:35]      raise TypeError("argument should be a bytes-like object or ASCII "
+[01:19:35]      "string, not %r" % s.__class__.__name__) from None
+[01:19:35]      TypeError: argument should be a bytes-like object or ASCII string, not 'NoneType'
+[01:19:35] FAIL model-0 x necklace-02
+[01:19:37] GEN  model-0 x necklace-03 ...
+[01:20:00]      Traceback (most recent call last):
+[01:20:00]      File "<string>", line 8, in <module>
+[01:20:00]      open('data/generated/chatgpt-image-2.6-sunburst/model-0-x-necklace-03.png','wb').write(base64.b64decode(d['data'][0]['b64_json']))
+[01:20:00]      ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+[01:20:00]      File "/Users/mohammadali/.pyenv/versions/3.13.13/lib/python3.13/base64.py", line 83, in b64decode
+[01:20:00]      s = _bytes_from_decode_data(s)
+[01:20:00]      File "/Users/mohammadali/.pyenv/versions/3.13.13/lib/python3.13/base64.py", line 45, in _bytes_from_decode_data
+[01:20:00]      raise TypeError("argument should be a bytes-like object or ASCII "
+[01:20:00]      "string, not %r" % s.__class__.__name__) from None
+[01:20:00]      TypeError: argument should be a bytes-like object or ASCII string, not 'NoneType'
+[01:20:00] FAIL model-0 x necklace-03
+[01:20:02] GEN  model-1 x necklace-01 ...
+[01:20:26]      Traceback (most recent call last):
+[01:20:26]      File "<string>", line 8, in <module>
+[01:20:26]      open('data/generated/chatgpt-image-2.6-sunburst/model-1-x-necklace-01.png','wb').write(base64.b64decode(d['data'][0]['b64_json']))
+[01:20:26]      ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+[01:20:26]      File "/Users/mohammadali/.pyenv/versions/3.13.13/lib/python3.13/base64.py", line 83, in b64decode
+[01:20:26]      s = _bytes_from_decode_data(s)
+[01:20:26]      File "/Users/mohammadali/.pyenv/versions/3.13.13/lib/python3.13/base64.py", line 45, in _bytes_from_decode_data
+[01:20:26]      raise TypeError("argument should be a bytes-like object or ASCII "
+[01:20:26]      "string, not %r" % s.__class__.__name__) from None
+[01:20:26]      TypeError: argument should be a bytes-like object or ASCII string, not 'NoneType'
+[01:20:26] FAIL model-1 x necklace-01
+[01:20:28] GEN  model-1 x necklace-02 ...
+[01:20:50]      Traceback (most recent call last):
+[01:20:50]      File "<string>", line 8, in <module>
+[01:20:50]      open('data/generated/chatgpt-image-2.6-sunburst/model-1-x-necklace-02.png','wb').write(base64.b64decode(d['data'][0]['b64_json']))
+[01:20:50]      ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+[01:20:50]      File "/Users/mohammadali/.pyenv/versions/3.13.13/lib/python3.13/base64.py", line 83, in b64decode
+[01:20:50]      s = _bytes_from_decode_data(s)
+[01:20:50]      File "/Users/mohammadali/.pyenv/versions/3.13.13/lib/python3.13/base64.py", line 45, in _bytes_from_decode_data
+[01:20:50]      raise TypeError("argument should be a bytes-like object or ASCII "
+[01:20:50]      "string, not %r" % s.__class__.__name__) from None
+[01:20:50]      TypeError: argument should be a bytes-like object or ASCII string, not 'NoneType'
+[01:20:50] FAIL model-1 x necklace-02
+[01:20:52] GEN  model-1 x necklace-03 ...
+[01:21:12]      Traceback (most recent call last):
+[01:21:12]      File "<string>", line 8, in <module>
+[01:21:12]      open('data/generated/chatgpt-image-2.6-sunburst/model-1-x-necklace-03.png','wb').write(base64.b64decode(d['data'][0]['b64_json']))
+[01:21:12]      ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+[01:21:12]      File "/Users/mohammadali/.pyenv/versions/3.13.13/lib/python3.13/base64.py", line 83, in b64decode
+[01:21:12]      s = _bytes_from_decode_data(s)
+[01:21:12]      File "/Users/mohammadali/.pyenv/versions/3.13.13/lib/python3.13/base64.py", line 45, in _bytes_from_decode_data
+[01:21:12]      raise TypeError("argument should be a bytes-like object or ASCII "
+[01:21:12]      "string, not %r" % s.__class__.__name__) from None
+[01:21:12]      TypeError: argument should be a bytes-like object or ASCII string, not 'NoneType'
+[01:21:12] FAIL model-1 x necklace-03
+[01:21:14] GEN  amie x necklace-01 ...
+[01:21:48]      Traceback (most recent call last):
+[01:21:48]      File "<string>", line 8, in <module>
+[01:21:48]      open('data/generated/chatgpt-image-2.6-sunburst/amie-x-necklace-01.png','wb').write(base64.b64decode(d['data'][0]['b64_json']))
+[01:21:48]      ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+[01:21:48]      File "/Users/mohammadali/.pyenv/versions/3.13.13/lib/python3.13/base64.py", line 83, in b64decode
+[01:21:48]      s = _bytes_from_decode_data(s)
+[01:21:48]      File "/Users/mohammadali/.pyenv/versions/3.13.13/lib/python3.13/base64.py", line 45, in _bytes_from_decode_data
+[01:21:48]      raise TypeError("argument should be a bytes-like object or ASCII "
+[01:21:48]      "string, not %r" % s.__class__.__name__) from None
+[01:21:48]      TypeError: argument should be a bytes-like object or ASCII string, not 'NoneType'
+[01:21:48] FAIL amie x necklace-01
+[01:21:50] GEN  amie x necklace-02 ...
+[01:22:20]      Traceback (most recent call last):
+[01:22:20]      File "<string>", line 8, in <module>
+[01:22:20]      open('data/generated/chatgpt-image-2.6-sunburst/amie-x-necklace-02.png','wb').write(base64.b64decode(d['data'][0]['b64_json']))
+[01:22:20]      ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+[01:22:20]      File "/Users/mohammadali/.pyenv/versions/3.13.13/lib/python3.13/base64.py", line 83, in b64decode
+[01:22:20]      s = _bytes_from_decode_data(s)
+[01:22:20]      File "/Users/mohammadali/.pyenv/versions/3.13.13/lib/python3.13/base64.py", line 45, in _bytes_from_decode_data
+[01:22:20]      raise TypeError("argument should be a bytes-like object or ASCII "
+[01:22:20]      "string, not %r" % s.__class__.__name__) from None
+[01:22:20]      TypeError: argument should be a bytes-like object or ASCII string, not 'NoneType'
+[01:22:20] FAIL amie x necklace-02
+[01:22:22] GEN  amie x necklace-03 ...
+[01:22:49]      Traceback (most recent call last):
+[01:22:49]      File "<string>", line 8, in <module>
+[01:22:49]      open('data/generated/chatgpt-image-2.6-sunburst/amie-x-necklace-03.png','wb').write(base64.b64decode(d['data'][0]['b64_json']))
+[01:22:49]      ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+[01:22:49]      File "/Users/mohammadali/.pyenv/versions/3.13.13/lib/python3.13/base64.py", line 83, in b64decode
+[01:22:49]      s = _bytes_from_decode_data(s)
+[01:22:49]      File "/Users/mohammadali/.pyenv/versions/3.13.13/lib/python3.13/base64.py", line 45, in _bytes_from_decode_data
+[01:22:49]      raise TypeError("argument should be a bytes-like object or ASCII "
+[01:22:49]      "string, not %r" % s.__class__.__name__) from None
+[01:22:49]      TypeError: argument should be a bytes-like object or ASCII string, not 'NoneType'
+[01:22:49] FAIL amie x necklace-03
+[01:22:51] === Experiment end ===
+[01:24:12] NOTE: chatgpt-image-2.6-sunburst not in catalog -> using gpt-image-2.6-sunburst
+[01:24:12] === Experiment start | model=gpt-image-2.6-sunburst ===
+[01:24:12] SKIP model-0 x necklace-01 (exists)
+[01:24:12] GEN  model-0 x necklace-02 ...
+[01:24:47]      OK downloaded (usd=0.0432065)
+[01:24:47] DONE model-0 x necklace-02 -> data/generated/chatgpt-image-2.6-sunburst/model-0-x-necklace-02.png (2.0M)
+[01:24:49] GEN  model-0 x necklace-03 ...
+[01:25:16]      OK downloaded (usd=0.0432065)
+[01:25:16] DONE model-0 x necklace-03 -> data/generated/chatgpt-image-2.6-sunburst/model-0-x-necklace-03.png (2.0M)
+[01:25:18] GEN  model-1 x necklace-01 ...
+[01:25:53]      OK downloaded (usd=0.0432065)
+[01:25:53] DONE model-1 x necklace-01 -> data/generated/chatgpt-image-2.6-sunburst/model-1-x-necklace-01.png (2.0M)
+[01:25:55] GEN  model-1 x necklace-02 ...
+[01:26:30]      OK downloaded (usd=0.0432065)
+[01:26:30] DONE model-1 x necklace-02 -> data/generated/chatgpt-image-2.6-sunburst/model-1-x-necklace-02.png (2.0M)
+[01:26:32] GEN  model-1 x necklace-03 ...
+[01:27:03]      OK downloaded (usd=0.0432065)
+[01:27:03] DONE model-1 x necklace-03 -> data/generated/chatgpt-image-2.6-sunburst/model-1-x-necklace-03.png (2.0M)
+[01:27:05] GEN  amie x necklace-01 ...
